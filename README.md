@@ -20,7 +20,7 @@ Matches final-year project teams to faculty mentors. Each team ranks three teach
 
 The first login can take up to a minute while the free server wakes up. The demo uses sample data that resets when the server restarts.
 
-### Try these in your browser
+### Projects
 
 <table>
 <tr>
@@ -31,10 +31,10 @@ A digital logic lab: wire up 74-series chips, probe signals and run 8 guided exp
 <a href="https://digital-ic-trainer.vercel.app">Live demo</a> · <a href="https://github.com/mahanthdu2007-hue/Digital-IC-Trainer">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://aeron-ruddy.vercel.app"><img src="https://raw.githubusercontent.com/mahanthdu2007-hue/Aeron/main/docs/screenshot.png" alt="Aeron streetwear storefront" width="100%"></a>
-<br><b>Aeron</b><br>
-A streetwear store with cart, wishlist, sign-in and a Razorpay checkout integration.<br>
-<a href="https://aeron-ruddy.vercel.app">Live demo</a> · <a href="https://github.com/mahanthdu2007-hue/Aeron">Code</a>
+<a href="https://github.com/mahanthdu2007-hue/VIT-ZSH"><img src="https://raw.githubusercontent.com/mahanthdu2007-hue/VIT-ZSH/main/docs/screenshot.png" alt="PRISM results page with AI/ML Engineer ranked first at 84.5 out of 100" width="100%"></a>
+<br><b>PRISM Engine</b><br>
+Ranks 55 careers for students by fit, cost and job demand, and finds a middle path when parents disagree. Built for DataQuest 3.0.<br>
+<a href="https://github.com/mahanthdu2007-hue/VIT-ZSH">Code</a>
 </td>
 </tr>
 <tr>
@@ -57,7 +57,6 @@ A gym site with programs, trainers, plans and a sample booking flow.<br>
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**PRISM Engine**](https://github.com/mahanthdu2007-hue/VIT-ZSH) | Ranks 55 careers for students by fit, cost and job demand, and finds a middle path when student and parents disagree. Built for the DataQuest 3.0 final round. | Python, FastAPI, React |
 | [**AI Traffic Control**](https://github.com/mahanthdu2007-hue/AI-Traffic) | Counts vehicles on two cameras and gives the busier road the green light through an ESP32. | Python, YOLOv8, OpenCV |
 | [**LMPC Label Scanner**](https://github.com/mahanthdu2007-hue/SIH-LMPC-Inspector) | Reads package labels with OCR and flags price or quantity declarations that need review. Smart India Hackathon team project. | Python, FastAPI, EasyOCR |
 | [**ViralForge AI**](https://github.com/mahanthdu2007-hue/VIRALFORGE) | Finds the best moments in a long video and cuts them into vertical Shorts, keeping the original voice. In progress. | TypeScript, Next.js, FFmpeg |
