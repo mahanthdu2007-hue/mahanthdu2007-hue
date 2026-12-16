@@ -5,11 +5,13 @@
   <img alt="Mahanth D U, CS student. Books of skills fall onto a shelf: TypeScript, Python, C++, React, Next.js, Tailwind, Node.js, Express, FastAPI, PyTorch, YOLOv8, OpenCV and SQLite." src="shelf-light.svg" width="100%">
 </picture>
 
-### Featured: PRISM Engine
+### Featured: Mentor Allocation
 
-<a href="https://github.com/mahanthdu2007-hue/VIT-ZSH"><img src="https://raw.githubusercontent.com/mahanthdu2007-hue/VIT-ZSH/main/docs/screenshot.png" alt="PRISM results page: AI/ML Engineer ranked first with 84.5 out of 100, split into five coloured scores" width="100%"></a>
+<a href="https://software-project-eta.vercel.app"><img src="mentor-allocation.png" alt="Mentor Allocation login page, drawn as an open book with a sunset cover" width="100%"></a>
 
-Career choices the whole family can understand. PRISM ranks 55 careers by fit, cost and job demand, uses an optimizer to find routes the family can afford, and finds a middle path when student and parents disagree. Built for the DataQuest 3.0 final round with Python, FastAPI and React. [See how it works](https://github.com/mahanthdu2007-hue/VIT-ZSH)
+Matches final-year project teams to faculty mentors. Each team ranks three teachers, and a matching algorithm based on Gale–Shapley scores every pair by shared domains and priority. When a teacher is over-requested, the teacher picks. A team project built with React, Express and SQLite, with 26 automated tests.
+
+**[Open the live demo](https://software-project-eta.vercel.app)**
 
 ### Try these in your browser
 
@@ -48,7 +50,7 @@ A gym site with programs, trainers, plans and a sample booking flow.<br>
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**Mentor Allocation**](https://software-project-eta.vercel.app) | Matches final-year project teams to faculty mentors by domain and preference. When a teacher is over-requested, the teacher picks. Team project. | React, Express, SQLite |
+| [**PRISM Engine**](https://github.com/mahanthdu2007-hue/VIT-ZSH) | Ranks 55 careers for students by fit, cost and job demand, and finds a middle path when student and parents disagree. Built for the DataQuest 3.0 final round. | Python, FastAPI, React |
 | [**AI Traffic Control**](https://github.com/mahanthdu2007-hue/AI-Traffic) | Counts vehicles on two cameras and gives the busier road the green light through an ESP32. | Python, YOLOv8, OpenCV |
 | [**LMPC Label Scanner**](https://github.com/mahanthdu2007-hue/SIH-LMPC-Inspector) | Reads package labels with OCR and flags price or quantity declarations that need review. Smart India Hackathon team project. | Python, FastAPI, EasyOCR |
 | [**ViralForge AI**](https://github.com/mahanthdu2007-hue/VIRALFORGE) | Finds the best moments in a long video and cuts them into vertical Shorts, keeping the original voice. In progress. | TypeScript, Next.js, FFmpeg |
