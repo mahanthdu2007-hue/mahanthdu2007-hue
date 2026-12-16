@@ -1,8 +1,8 @@
-<!-- The card is drawn by build.py. Edit the INFO list there, then run: python build.py -->
+<!-- The bookshelf is drawn by shelf.py. Edit the BOOKS list there, then run: python shelf.py -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <img alt="Mahanth D U: CS student building AI tools and full-stack web apps with TypeScript, Python and C++." src="light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="shelf-dark.svg">
+  <img alt="Mahanth D U, CS student. Books of skills fall onto a shelf: TypeScript, Python, C++, React, Next.js, Tailwind, Node.js, Express, FastAPI, PyTorch, YOLOv8, OpenCV and SQLite." src="shelf-light.svg" width="100%">
 </picture>
 
 ### Projects
