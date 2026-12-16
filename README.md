@@ -13,6 +13,13 @@ Matches final-year project teams to faculty mentors. Each team ranks three teach
 
 **[Open the live demo](https://software-project-eta.vercel.app)**
 
+| Role to choose | Username | Password |
+|---|---|---|
+| Admin | `admin` | `admin123` |
+| Student | `team1` | `team123` |
+
+The first login can take up to a minute while the free server wakes up. The demo uses sample data that resets when the server restarts.
+
 ### Try these in your browser
 
 <table>
