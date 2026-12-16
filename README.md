@@ -37,20 +37,6 @@ Ranks 55 careers for students by fit, cost and job demand, and finds a middle pa
 <a href="https://github.com/mahanthdu2007-hue/VIT-ZSH">Code</a>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://cafe-nesta.vercel.app"><img src="https://raw.githubusercontent.com/mahanthdu2007-hue/CafeNesta/main/docs/screenshot.png" alt="Cafe Nestaa homepage" width="100%"></a>
-<br><b>Cafe Nestaa</b><br>
-A cafe site concept with a filterable menu, gallery and WhatsApp table requests.<br>
-<a href="https://cafe-nesta.vercel.app">Live demo</a> · <a href="https://github.com/mahanthdu2007-hue/CafeNesta">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://mahanthdu2007-hue.github.io/GymWebsite/"><img src="https://raw.githubusercontent.com/mahanthdu2007-hue/GymWebsite/main/docs/screenshot.png" alt="PLAN B gym homepage" width="100%"></a>
-<br><b>PLAN B</b><br>
-A gym site with programs, trainers, plans and a sample booking flow.<br>
-<a href="https://mahanthdu2007-hue.github.io/GymWebsite/">Live demo</a> · <a href="https://github.com/mahanthdu2007-hue/GymWebsite">Code</a>
-</td>
-</tr>
 </table>
 
 ### More projects
