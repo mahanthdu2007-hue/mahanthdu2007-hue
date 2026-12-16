@@ -1,3 +1,5 @@
+<!-- The card is drawn by build.py. Edit the INFO list there, then run: python build.py -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <img alt="Mahanth D U: CS student building AI tools and full-stack web apps with TypeScript, Python and C++." src="light.svg" width="100%">
